@@ -1,0 +1,1 @@
+Andrea Birthday Interactive\n\nOpen index.html in a browser. Drag on the game area to pull the arrow back, then release to shoot at the heart. Works with touch and mouse.\n\nFiles: index.html, style.css, script.js\n

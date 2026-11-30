@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A little surprise for Andrea</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<main id="game">
+  <header><span class="tiny">A LITTLE BIRTHDAY MAGIC</span><h1>Happy Birthday, Andrea! ✨</h1><p class="hint" id="hint">Pull the arrow back, aim at the heart, and let go.</p></header>
+  <section class="arena" id="arena" aria-label="Bow and heart target game">
+    <div class="target" id="target"><div class="heart">♥</div></div>
+    <div class="bow" id="bow"><div class="bowcurve"></div><div class="string" id="string"></div></div>
+    <div class="arrow" id="arrow"><div class="shaft"></div><div class="head"></div><div class="tail"></div></div>
+    <div class="instruction" id="instruction">↖ DRAG BACK</div>
+  </section>
+  <div class="bottom"><div class="meter"><span id="meterFill"></span></div><p>Tip: pull opposite the direction you want to shoot.</p></div>
+</main>
+<section id="reveal" class="reveal hidden">
+  <div class="burst" id="burst"></div>
+  <div class="card"><div class="cake">🎂</div><div class="tiny">TODAY IS YOUR DAY</div><h2>Happy Birthday, Andrea! 💗</h2>
+  <p>Hope your day is filled with laughter, lovely surprises, and little moments that make you smile.</p>
+  <p>You deserve a year full of happiness, good memories, and all the wonderful things coming your way.</p>
+  <p class="signature">Have the best birthday ever! ✨</p>
+  <button id="again">Replay the surprise</button></div>
+</section>
+<script src="script.js"></script>
+</body></html>
